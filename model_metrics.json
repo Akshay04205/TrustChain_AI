@@ -1,0 +1,50 @@
+{
+  "train_size": 240,
+  "test_size": 60,
+  "accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "multiclass_brier_score": 0.0018940853128851347,
+  "top_label_ece": 0.03546488298521733,
+  "log_loss": 0.036110978887261676,
+  "calibration_method": "sigmoid calibration using 3-fold training-only cross-validation",
+  "evaluation_data": "synthetic incidents; not real production performance",
+  "per_class": {
+    "ROLLBACK": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 17
+    },
+    "RESTART": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    "IGNORE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 23
+    }
+  },
+  "confusion": {
+    "ROLLBACK": {
+      "ROLLBACK": 17,
+      "RESTART": 0,
+      "IGNORE": 0
+    },
+    "RESTART": {
+      "ROLLBACK": 0,
+      "RESTART": 20,
+      "IGNORE": 0
+    },
+    "IGNORE": {
+      "ROLLBACK": 0,
+      "RESTART": 0,
+      "IGNORE": 23
+    }
+  }
+}
